@@ -1,13 +1,12 @@
-# Daniel Gur Arye
+<a href="https://danielgurarye.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/hero-ascii-dark-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/hero-ascii-light-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="images/hero-ascii-dark.webp">
+    <img src="images/hero-ascii-light.webp" width="100%" alt="Daniel Gur Arye, drawn in ASCII, with design and code tools falling onto the letters. Opens danielgurarye.com">
+  </picture>
+</a>
 
-AI product designer in Tel Aviv. I design AI tools and build them in real code.
+**AI product designer in Tel Aviv. I design AI tools and build them in real code.**
 
-**[See my portfolio: danielgurarye.com](https://danielgurarye.com)**
-
-- **[Sneak Peek](https://trysneakpeek.com)**: compare UI versions from your coding agent side by side, in your real code
-- **[Interactive Components](https://components.danielgurarye.com)**: 120 components you can pull, tear and flick
-- **[Daniel Skills](https://github.com/michael-jordan-coder/daniel-skills)**: skills for Claude Code, from watching a video frame by frame to previewing every state of a component
-
-Open to full-time roles, on site or remote.
-
-[LinkedIn](https://www.linkedin.com/in/daniel-gur-arye)
+Open to full-time roles, on site or remote. [danielgurarye.com](https://danielgurarye.com) · [LinkedIn](https://www.linkedin.com/in/daniel-gur-arye)
